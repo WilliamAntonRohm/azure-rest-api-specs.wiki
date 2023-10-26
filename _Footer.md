@@ -1,0 +1,1 @@
+https://github.com/WilliamAntonRohm/azure-rest-api-specs.wiki.git
